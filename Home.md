@@ -39,10 +39,10 @@ while preserving electrical and protocol compatibility.
 
 # Wiki Structure
 
-## 1. Project Overview
+## [1. Project Overview](https://github.com/Spb2005/Thrustmaster-T248-reverse-engineering/wiki/1.-Project-Overview)
 System architecture, communication concept, and design philosophy.
 
-## 2. Hardware Analysis
+## [2. Hardware Analysis](https://github.com/Spb2005/Thrustmaster-T248-reverse-engineering/wiki/2.--Hardware-Analysis)
 Physical and electrical reverse engineering:
 - Wheel disassembly  
 - PCB analysis  
@@ -52,7 +52,7 @@ Physical and electrical reverse engineering:
 - Pedal set  
 - Wheelbase internals  
 
-## 3. Communication Protocol
+## [3. Communication Protocol](https://github.com/Spb2005/Thrustmaster-T248-reverse-engineering/wiki/3.-Communication-Protocol)
 Complete UART protocol documentation:
 - UART configuration  
 - Startup sequence  
@@ -63,20 +63,20 @@ Complete UART protocol documentation:
   - Display data frames  
 - Shutdown sequence  
 
-## 4. Wheel Emulator
+## [4. Wheel Emulator](https://github.com/Spb2005/Thrustmaster-T248-reverse-engineering/wiki/4.-Wheel-Emulator)
 Implementation details:
 - Emulator architecture  
 - Development history (V1.x evolution)  
 - V2.0 stable implementation  
 - DIY schematic  
 
-## 5. Firmware Analysis
+## [5. Firmware Analysis](https://github.com/Spb2005/Thrustmaster-T248-reverse-engineering/wiki/5.-Firmware-Analysis)
 Low-level firmware investigation:
 - SWD debug interface  
 - Firmware structure  
 - Firmware update mechanism  
 
-## 6. Research Status
+## [6. Research Status](https://github.com/Spb2005/Thrustmaster-T248-reverse-engineering/wiki/6.-Research-Status)
 - Resolved questions  
 - Open questions  
 - Future work roadmap  
