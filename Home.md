@@ -1,53 +1,82 @@
-# Overview
+# T248 Reverse Engineering – Wiki
 
-This project documents the reverse engineering of the Thrustmaster T248 steering wheel  
-and the development of a working wheel emulator for custom steering wheels.
+This Wiki documents the reverse engineering of the Thrustmaster T248 steering wheel
+and the development of a fully functional wheel emulator for custom steering wheels.
 
-The goal is to allow fully custom-built steering wheels  
-to operate with a stock T248 wheelbase.
+The objective is to understand the hardware architecture, communication protocol,
+and firmware behavior well enough to electronically emulate the original wheel
+on a stock T248 wheelbase.
 
-# Current Status (December 2025)
+---
 
-- Communication protocol largely understood  
-- Fully working wheel emulator (RP2040-based)  
-- Custom wheels operate reliably on stock hardware  
-- Display data decoding still incomplete  
+# Project Status (December 2025)
+
+Current state of the research:
+
+- UART communication protocol largely decoded
+- Startup and keep-alive mechanism fully understood
+- Button and encoder transmission working reliably
+- RP2040-based wheel emulator (V2.0) fully operational
+- Custom wheels confirmed working on stock wheelbase
+- Display data decoding still incomplete
+- Firmware update mechanism partially understood
+
+---
+
+# System Architecture (High-Level)
+
+The T248 system consists of:
+
+- Wheelbase (main MCU + motor control)
+- Steering wheel (secondary MCU + inputs + display)
+- UART communication link between wheel and base
+- Firmware update mechanism via PC software
+
+The emulator replaces the original steering wheel electronics
+while preserving electrical and protocol compatibility.
+
+---
 
 # Wiki Structure
 
 ## 1. Project Overview
-General architecture and system explanation.
+System architecture, communication concept, and design philosophy.
 
 ## 2. Hardware Analysis
+Physical and electrical reverse engineering:
 - Wheel disassembly  
-- PCB reverse engineering  
-- Wheel connector
+- PCB analysis  
+- Wheel connector pinout  
 - Encoders  
-- Screen   
-- Pedal set
-- Wheelbase
+- Display module  
+- Pedal set  
+- Wheelbase internals  
 
 ## 3. Communication Protocol
-- UART configuration
-- Startup Sequence
-- Normal operation
-   - Keep-alive frames  
-   - Button frames (B0 / B1)  
-   - General data frames (F3)  
-   - Screen data frames  
-- Shutdown Sequence
+Complete UART protocol documentation:
+- UART configuration  
+- Startup sequence  
+- Normal operation  
+  - Keep-alive frames  
+  - Button frames (B0 / B1)  
+  - General data frames (F3)  
+  - Display data frames  
+- Shutdown sequence  
 
 ## 4. Wheel Emulator
+Implementation details:
 - Emulator architecture  
-- Development history (V1.x)  
-- V2.0 stable version  
-- Schematic for DIY Wheels
+- Development history (V1.x evolution)  
+- V2.0 stable implementation  
+- DIY schematic  
 
 ## 5. Firmware Analysis
-- SWD Debug interface
-- Firmware update mechanism
+Low-level firmware investigation:
+- SWD debug interface  
+- Firmware structure  
+- Firmware update mechanism  
 
 ## 6. Research Status
 - Resolved questions  
 - Open questions  
-- Future work  
+- Future work roadmap  
